@@ -1,6 +1,5 @@
 {
   "license": "0BSD",
-  "main": "index.js",
   "dependencies": {
     "expo": "~56.0.24",
     "expo-status-bar": "~56.0.4",
