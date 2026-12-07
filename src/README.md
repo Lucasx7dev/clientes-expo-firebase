@@ -1,11 +1,12 @@
-# Instruções de utilização
+Instruções de utilização
 
-## Instalação do Site
+Aplicativo mobile desenvolvido em React Native (Expo) com:
 
-O site em HTML/CSS/JS é um projeto estático, logo pode ser utilizado tanto em servidores...
-
-## Histórico de versões
-
-### [0.1.0] - DD/MM/AA
-#### Adicionado
-- Adicionado ...
+Login de usuário
+Cadastro de clientes (CRUD) com Firebase Firestore
+Jogo da Velha local (2 jogadores no mesmo aparelho)
+Jogo da Velha Online (multiplayer): cada jogador usa seu próprio aparelho e espera a vez do outro
+Pré-requisitos
+Node.js (versão LTS)
+Aplicativo Expo Go no celular (Android ou iOS), ou o Expo Snack
+Um projeto no Firebase com o Firestore criado
