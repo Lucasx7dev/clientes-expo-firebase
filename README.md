@@ -1,42 +1,39 @@
-# TÍTULO DO PROJETO
+# App Clientes
 
-`PPC-CC: PUC Poços de Caldas - Ciência da Computação`
-`Disciplina: NOME DA DISCIPLINA`
-`2021 - Semestre 1`
+Aplicativo mobile desenvolvido com **React Native** e **Expo**, com cadastro de clientes integrado ao **Firebase Firestore** e um jogo da velha.
 
-## Integrantes
+## Funcionalidades
 
-- Jeff Bezos
-- Bill Gates
-- Larry Ellison
-- Mark Zuckerberg
+- **Login local:** tela de acesso simulada, com sessão salva no aparelho via AsyncStorage.
+- **Clientes:** cadastro, consulta, edição e exclusão (CRUD), com busca por nome, telefone ou e-mail.
+- **Jogo da Velha:** partida para dois jogadores, com destaque da linha vencedora e placar.
+- **Navegação** entre as telas e suporte ao botão "voltar" do Android.
 
-## Professor
+## Tecnologias
 
-- Mestre Yoda
+- React Native + Expo
+- React Native Paper (interface)
+- AsyncStorage (sessão do usuário)
+- Firebase Firestore, acessado pela API REST
 
-# Documentação
+## Estrutura
 
-<ol>
-<li><a href="docs/1-Documentação de Contexto.md"> Documentação de Contexto</a></li>
-<li><a href="docs/2-Especificação do Projeto.md"> Especificação do Projeto</a></li>
-<li><a href="docs/3-Projeto de Interface.md"> Projeto de Interface</a></li>
-<li><a href="docs/4-Metodologia.md"> Metodologia</a></li>
-<li><a href="docs/5-Arquitetura da Solução.md"> Arquitetura da Solução</a></li>
-<li><a href="docs/6-Template padrão do Site.md"> Template padrão do Site</a></li>
-<li><a href="docs/7-Programação de Funcionalidades.md"> Programação de Funcionalidades</a></li>
-<li><a href="docs/8-Plano de Testes de Software.md"> Plano de Testes de Software</a></li>
-<li><a href="docs/9-Registro de Testes de Software.md"> Registro de Testes de Software</a></li>
-<li><a href="docs/10-Plano de Testes de Usabilidade.md"> Plano de Testes de Usabilidade</a></li>
-<li><a href="docs/11-Registro de Testes de Usabilidade.md"> Registro de Testes de Usabilidade</a></li>
-<li><a href="docs/12-Apresentação do Projeto.md"> Apresentação do Projeto</a></li>
-<li><a href="docs/13-Referências.md"> Referências</a></li>
-</ol>
+├── App.js                    # Navegação e controle de sessão
+├── firebase.js               # Acesso ao Firestore (API REST)
+├── screens/
+│   ├── LoginScreen.js
+│   ├── HomeScreen.js
+│   ├── ClientesScreen.js
+│   └── JogoDaVelhaScreen.js
 
-# Código
+## Como executar
 
-<li><a href="src/README.md"> Código Fonte</a></li>
+1. Crie um projeto no [Firebase Console](https://console.firebase.google.com) e ative o **Firestore Database**.
+2. Preencha `PROJECT_ID` e `API_KEY` no `firebase.js`.
+3. Publique as regras do Firestore para a coleção `clientes`.
+4. Abra o projeto no [Expo Snack](https://snack.expo.dev), ou rode localmente com `npm install` e `npx expo start`.
+5. Escaneie o QR code com o app **Expo Go**.
 
-# Apresentação
+## Observações
 
-<li><a href="presentation/README.md"> Apresentação da solução</a></li>
+O login é apenas demonstrativo e não protege os dados. As regras do Firestore estão abertas para facilitar os testes, então não use dados reais de clientes sem implementar autenticação.
